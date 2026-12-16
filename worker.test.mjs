@@ -54,6 +54,7 @@ test("each registered module appears on the home page and resolves to its reposi
     assert.match(slug, /^[a-z][a-z0-9-]*$/);
     assert.match(pkg.repository, /^[a-zA-Z0-9_-]+\/[a-zA-Z0-9_.-]+$/);
     assert.ok(page.includes(`href="/${slug}"`));
+    assert.ok(page.includes(`href="https://pkg.go.dev/go.yajrabox.com/${slug}"`));
     assert.ok(page.includes(`go get go.yajrabox.com/${slug}@latest`));
     const response = await request(`/${slug}/child?go-get=1`);
     assert.ok((await response.text()).includes(`go.yajrabox.com/${slug} git https://github.com/${pkg.repository}`));

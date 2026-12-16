@@ -2,7 +2,7 @@
 
 [Go packages for Laravel](https://go.yajrabox.com/) use stable import paths while
 the source and version tags live on GitHub. The same [package list](packages.js)
-drives the home page, browser redirects and Go module discovery.
+drives the home page, API documentation links, browser redirects and Go module discovery.
 
 ```sh
 go get go.yajrabox.com/acl@latest

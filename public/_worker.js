@@ -9,7 +9,10 @@ function escapeText(text) {
 
 const sections = Array.from(packages, ([slug, pkg]) => `
     <section>
-      <h2><a href="/${slug}">${escapeText(pkg.name)}</a></h2>
+      <div class="links">
+        <h2><a href="/${slug}">${escapeText(pkg.name)}</a></h2>
+        <a href="https://pkg.go.dev/${domain}/${slug}" aria-label="Go docs for ${slug}">Go docs</a>
+      </div>
       <p>${escapeText(pkg.description)}</p>
       <code>go get ${domain}/${slug}@latest</code>
     </section>`).join("\n");
