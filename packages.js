@@ -10,4 +10,9 @@ export default new Map([
     repository: "yajra/laravel-datatables-go",
     description: "Search, sort and paginate database results for DataTables on the server.",
   }],
+  ["oracle", {
+    name: "Oracle",
+    repository: "yajra/laravel-oracle-go",
+    description: "Query Oracle databases, manage schemas and call PL/SQL routines from Laravel for Go.",
+  }],
 ]);

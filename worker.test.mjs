@@ -11,6 +11,7 @@ function request(path, method = "GET", env = {}) {
 for (const [name, repo, child] of [
   ["acl", "laravel-acl-go", "migrations"],
   ["datatables", "laravel-datatables-go", "editor"],
+  ["oracle", "laravel-oracle-go", "oci"],
 ]) {
   const source = "https://github.com/yajra/" + repo;
   test(`Go discovers the ${name} root from package paths`, async () => {
