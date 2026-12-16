@@ -5,6 +5,11 @@ export default new Map([
     repository: "yajra/laravel-acl-go",
     description: "Manage roles and permissions, then authorize requests in your application.",
   }],
+  ["address", {
+    name: "Address",
+    repository: "yajra/laravel-address-go",
+    description: "Look up Philippine regions, provinces, cities and barangays using PSA geographic codes.",
+  }],
   ["datatables", {
     name: "DataTables",
     repository: "yajra/laravel-datatables-go",

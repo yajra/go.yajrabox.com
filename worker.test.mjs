@@ -10,6 +10,7 @@ function request(path, method = "GET", env = {}) {
 
 for (const [name, repo, child] of [
   ["acl", "laravel-acl-go", "migrations"],
+  ["address", "laravel-address-go", "migrations"],
   ["datatables", "laravel-datatables-go", "editor"],
   ["oracle", "laravel-oracle-go", "oci"],
 ]) {
