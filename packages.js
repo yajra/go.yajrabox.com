@@ -20,4 +20,9 @@ export default new Map([
     repository: "yajra/laravel-oracle-go",
     description: "Query Oracle databases, manage schemas and call PL/SQL routines from Laravel for Go.",
   }],
+  ["sqlloader", {
+    name: "SQL Loader",
+    repository: "yajra/laravel-sql-loader-go",
+    description: "Bulk load CSV files and rows into Oracle tables with SQL*Loader.",
+  }],
 ]);
